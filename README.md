@@ -1,5 +1,8 @@
 # basalt-sqlite
 
+> **已并进 [basalt-sql-drive](https://github.com/kenconnet666/basalt-sql-drive)**（2026-12-21：三个驱动和统一抽象 sql 在一个仓库，这里的历史也在那边的 `sqlite/` 目录）。本仓库归档、不再更新。
+
+
 SQLite driver for the basalt language: the official C library called through its hooks (our allocator, locks, logging), typed rows, :memory: databases.
 
 > 状态：骨架（2026-12-20 建仓）。设计见 [docs/design.md](docs/design.md)，进度见 [docs/plan.md](docs/plan.md)。
